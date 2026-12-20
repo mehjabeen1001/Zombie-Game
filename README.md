@@ -33,10 +33,11 @@ The repository contains the C source files, header files, and other project file
 
 📥 How to Play
 
-1. Download the Windows game ZIP file from the Releases section.
-2. Extract the ZIP file.
-3. Open the extracted folder.
-4. Run "zombie.exe" to start the game.
+1. Download: "⬇️ Download Zombie Game for Windows"
+2. ( https://github.com/user-attachments/files/36617664/Zombie.Game.Windows.zip)
+3. Extract: Extract the downloaded ZIP file.
+4. Open: Open the extracted "Zombie-Game-Windows" folder.
+5. Run: Double-click "zombie.exe" to start the game.
 
 📚 Learning Outcomes
 
